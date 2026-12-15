@@ -1,4 +1,4 @@
-# 💸 CashFlow – Personal Finance Tracker (PHP + MySQL)
+# 💸 CashFlow – Personal Finance Tracker 
 
 A personal finance web app where each user creates their own account and manages their own income, expenses, budgets and savings goals, with charts and downloadable reports.
 
